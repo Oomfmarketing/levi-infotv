@@ -1,5 +1,5 @@
 {
- "checked": "2026-11-25T14:23Z",
+ "checked": "2026-11-29T13:25Z",
  "cams": {
   "LwihxyJ4V20": {
    "loc": "lapland",
@@ -59,7 +59,7 @@
    "loc": "levi",
    "name": "Aurora Cam",
    "state": "offline",
-   "reason": "This live stream recording is not available."
+   "reason": "This live stream recording is not available. (kept from last check)"
   },
   "PeLTbbI2i6U": {
    "loc": "yllas",
