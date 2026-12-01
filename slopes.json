@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-01T10:50:14Z",
+  "updated": "2026-12-01T13:51:09Z",
   "levi": {
-    "updated": "2026-12-01T10:50:15Z",
+    "updated": "2026-12-01T13:51:10Z",
     "slopesOpen": 2,
     "slopesTotal": 44,
     "liftsOpen": 8,
@@ -56,7 +56,7 @@
     "source": "https://levi-CloudProd-agent.frendsapp.com/api/statistics/v1/today"
   },
   "yllas": {
-    "updated": "2026-12-01T10:50:21Z",
+    "updated": "2026-12-01T13:51:17Z",
     "slopesOpen": 6,
     "liftsOpen": 5,
     "openSlopes": [
