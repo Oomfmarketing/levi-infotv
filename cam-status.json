@@ -1,5 +1,5 @@
 {
- "checked": "2026-11-30T15:28Z",
+ "checked": "2026-12-01T22:39Z",
  "cams": {
   "LwihxyJ4V20": {
    "loc": "lapland",
@@ -94,8 +94,8 @@
   "LMZQ7eFhm58": {
    "loc": "helsinki",
    "name": "Market Square",
-   "state": "unknown",
-   "reason": "This video is unavailable"
+   "state": "offline",
+   "reason": "This live stream recording is not available."
   },
   "CvOB-Is_yYU": {
    "loc": "helsinki",
