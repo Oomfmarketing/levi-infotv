@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-02T10:49:44Z",
+  "updated": "2026-12-02T13:56:50Z",
   "levi": {
-    "updated": "2026-12-02T10:49:45Z",
+    "updated": "2026-12-02T13:56:51Z",
     "slopesOpen": 2,
     "slopesTotal": 44,
-    "liftsOpen": 6,
+    "liftsOpen": 7,
     "liftsTotal": 28,
     "snowDepthCm": 10,
     "openSlopes": [
@@ -41,6 +41,10 @@
         "hours": "09:30-18:00"
       },
       {
+        "name": "Leevilandia – Family Park mattohissi 2",
+        "hours": "09:30-18:00"
+      },
+      {
         "name": "Leevilandia – Family Park sompahissi 1",
         "hours": "09:30-18:00"
       }
@@ -48,7 +52,7 @@
     "source": "https://levi-CloudProd-agent.frendsapp.com/api/statistics/v1/today"
   },
   "yllas": {
-    "updated": "2026-12-02T10:49:51Z",
+    "updated": "2026-12-02T13:56:58Z",
     "slopesOpen": 7,
     "liftsOpen": 6,
     "openSlopes": [
