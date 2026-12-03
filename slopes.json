@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-03T08:55:38Z",
+  "updated": "2026-12-03T09:50:02Z",
   "levi": {
-    "updated": "2026-12-03T08:55:40Z",
+    "updated": "2026-12-03T09:50:03Z",
     "slopesOpen": 2,
     "slopesTotal": 44,
     "liftsOpen": 9,
@@ -60,7 +60,7 @@
     "source": "https://levi-CloudProd-agent.frendsapp.com/api/statistics/v1/today"
   },
   "yllas": {
-    "updated": "2026-12-03T08:55:46Z",
+    "updated": "2026-12-03T09:50:09Z",
     "slopesOpen": 7,
     "liftsOpen": 7,
     "openSlopes": [
@@ -125,7 +125,7 @@
         "hours": "10:00-16:45"
       },
       {
-        "name": "Taikamatto",
+        "name": "Ylläs Kids South/ Taikamatto",
         "hours": "10:00-17:00"
       }
     ],
