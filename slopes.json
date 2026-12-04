@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-04T08:54:53Z",
+  "updated": "2026-12-04T09:52:35Z",
   "levi": {
-    "updated": "2026-12-04T08:54:54Z",
+    "updated": "2026-12-04T09:52:37Z",
     "slopesOpen": 8,
     "slopesTotal": 44,
     "liftsOpen": 11,
@@ -92,13 +92,13 @@
       },
       {
         "name": "Gondoli 2000",
-        "hours": "09:30-17:00"
+        "hours": "09:30-18:00"
       }
     ],
     "source": "https://levi-CloudProd-agent.frendsapp.com/api/statistics/v1/today"
   },
   "yllas": {
-    "updated": "2026-12-04T08:55:00Z",
+    "updated": "2026-12-04T09:52:42Z",
     "slopesOpen": 6,
     "liftsOpen": 6,
     "openSlopes": [
