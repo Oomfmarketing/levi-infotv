@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-01T22:39Z",
+ "checked": "2026-12-04T05:14Z",
  "cams": {
   "LwihxyJ4V20": {
    "loc": "lapland",
@@ -79,11 +79,11 @@
    "state": "unknown",
    "reason": "This video is unavailable"
   },
-  "Cp4RRAEgpeU": {
+  "GnOIWxtAhaw": {
    "loc": "lapland",
    "name": "Santa Claus Village",
-   "state": "offline",
-   "reason": "embedding disabled by the channel"
+   "state": "unknown",
+   "reason": "This video is unavailable"
   },
   "wT8Zhh9MBEE": {
    "loc": "rovaniemi",
