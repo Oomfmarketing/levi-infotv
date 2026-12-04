@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-04T07:49:52Z",
+  "updated": "2026-12-04T08:54:53Z",
   "levi": {
-    "updated": "2026-12-04T07:49:54Z",
+    "updated": "2026-12-04T08:54:54Z",
     "slopesOpen": 8,
     "slopesTotal": 44,
     "liftsOpen": 11,
@@ -98,9 +98,9 @@
     "source": "https://levi-CloudProd-agent.frendsapp.com/api/statistics/v1/today"
   },
   "yllas": {
-    "updated": "2026-12-04T07:49:59Z",
-    "slopesOpen": 7,
-    "liftsOpen": 7,
+    "updated": "2026-12-04T08:55:00Z",
+    "slopesOpen": 6,
+    "liftsOpen": 6,
     "openSlopes": [
       {
         "name": "Go Snow-Kart (valaistu,lumetettu)",
@@ -114,11 +114,6 @@
       {
         "name": "Koulurinne (valaistu, lumetettu)",
         "difficulty": "blue",
-        "hours": "10:00-19:00"
-      },
-      {
-        "name": "Gondolirinne (valaistu, lumetettu)",
-        "difficulty": "red",
         "hours": "10:00-19:00"
       },
       {
@@ -157,10 +152,6 @@
       {
         "name": "Ylläs Express",
         "hours": "10:00-19:00"
-      },
-      {
-        "name": "Ylläs 1 Gondoli",
-        "hours": "10:00-18:45"
       },
       {
         "name": "Ylläs Kids South/ Taikamatto",
