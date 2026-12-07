@@ -1,34 +1,116 @@
 {
-  "updated": "2026-12-07T04:55:39Z",
+  "updated": "2026-12-07T07:48:33Z",
   "levi": {
-    "updated": "2026-12-07T04:55:40Z",
-    "slopesOpen": 0,
+    "updated": "2026-12-07T07:48:34Z",
+    "slopesOpen": 8,
     "slopesTotal": 44,
-    "liftsOpen": 0,
+    "liftsOpen": 10,
     "liftsTotal": 28,
     "snowDepthCm": 10,
-    "openSlopes": [],
-    "openLifts": [],
+    "openSlopes": [
+      {
+        "name": "E.1",
+        "difficulty": "red",
+        "hours": "09:30-19:00"
+      },
+      {
+        "name": "N.1",
+        "difficulty": "red",
+        "hours": "09:30-19:00"
+      },
+      {
+        "name": "8.3",
+        "difficulty": "blue",
+        "hours": "09:30-18:00"
+      },
+      {
+        "name": "8.4",
+        "difficulty": "blue",
+        "hours": "09:30-18:00"
+      },
+      {
+        "name": "W.3",
+        "difficulty": "red",
+        "hours": "09:30-18:00"
+      },
+      {
+        "name": "G.1",
+        "difficulty": "blue",
+        "hours": "09:30-18:00"
+      },
+      {
+        "name": "G.3",
+        "difficulty": "blue",
+        "hours": "09:30-18:00"
+      },
+      {
+        "name": "14.3",
+        "difficulty": "blue",
+        "hours": "09:30-18:00"
+      }
+    ],
+    "openLifts": [
+      {
+        "name": "Express gondoli",
+        "hours": "09:30-23:00"
+      },
+      {
+        "name": "North tuolihissi",
+        "hours": "09:30-19:00"
+      },
+      {
+        "name": "Glacier Express",
+        "hours": "09:30-19:00"
+      },
+      {
+        "name": "South tuolihissi",
+        "hours": "09:30-18:00"
+      },
+      {
+        "name": "Sunny Express",
+        "hours": "09:30-18:00"
+      },
+      {
+        "name": "Etelän sompahissi",
+        "hours": "09:30-18:00"
+      },
+      {
+        "name": "Leevilandia – Family Park mattohissi 2",
+        "hours": "09:30-18:00"
+      },
+      {
+        "name": "Leevilandia – Family Park sompahissi 1",
+        "hours": "09:30-18:00"
+      },
+      {
+        "name": "Levi West",
+        "hours": "09:30-18:00"
+      },
+      {
+        "name": "Gondoli 2000",
+        "hours": "09:30-18:00"
+      }
+    ],
     "source": "https://levi-CloudProd-agent.frendsapp.com/api/statistics/v1/today"
   },
   "yllas": {
-    "updated": "2026-12-07T04:55:46Z",
+    "updated": "2026-12-07T07:48:41Z",
     "slopesOpen": 7,
     "liftsOpen": 7,
     "openSlopes": [
       {
         "name": "Go Snow-Kart (valaistu,lumetettu)",
-        "hours": "10:00-18:30"
+        "hours": "10:00-16:30"
       },
       {
         "name": "Perherinne (valaistu, lumetettu)",
         "difficulty": "green",
-        "hours": "10:00-19:00"
+        "hours": "10:00-17:00"
       },
       {
         "name": "Koulurinne (valaistu, lumetettu)",
         "difficulty": "blue",
-        "hours": "10:00-19:00"
+        "hours": "10:00-17:00"
       },
       {
         "name": "Gondolirinne (valaistu, lumetettu)",
