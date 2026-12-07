@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-07T09:55:47Z",
+  "updated": "2026-12-07T10:49:20Z",
   "levi": {
-    "updated": "2026-12-07T09:55:48Z",
+    "updated": "2026-12-07T10:49:21Z",
     "slopesOpen": 6,
     "slopesTotal": 44,
-    "liftsOpen": 10,
+    "liftsOpen": 11,
     "liftsTotal": 28,
     "snowDepthCm": 10,
     "openSlopes": [
@@ -61,6 +61,10 @@
         "hours": "09:30-18:00"
       },
       {
+        "name": "Etelän sompahissi",
+        "hours": "09:30-18:00"
+      },
+      {
         "name": "Leevilandia – Family Park mattohissi 1",
         "hours": "09:30-18:00"
       },
@@ -84,7 +88,7 @@
     "source": "https://levi-CloudProd-agent.frendsapp.com/api/statistics/v1/today"
   },
   "yllas": {
-    "updated": "2026-12-07T09:55:54Z",
+    "updated": "2026-12-07T10:49:27Z",
     "slopesOpen": 7,
     "liftsOpen": 7,
     "openSlopes": [
