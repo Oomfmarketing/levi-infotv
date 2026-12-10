@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-10T13:50:40Z",
+  "updated": "2026-12-10T14:49:18Z",
   "levi": {
-    "updated": "2026-12-10T13:50:41Z",
+    "updated": "2026-12-10T14:49:20Z",
     "slopesOpen": 8,
     "slopesTotal": 44,
     "liftsOpen": 12,
@@ -102,9 +102,9 @@
     "source": "https://levi-CloudProd-agent.frendsapp.com/api/statistics/v1/today"
   },
   "yllas": {
-    "updated": "2026-12-10T13:50:47Z",
+    "updated": "2026-12-10T14:49:27Z",
     "slopesOpen": 7,
-    "liftsOpen": 7,
+    "liftsOpen": 6,
     "openSlopes": [
       {
         "name": "Go Snow-Kart (valaistu,lumetettu)",
@@ -156,10 +156,6 @@
       },
       {
         "name": "Vekkuli",
-        "hours": "10:00-17:00"
-      },
-      {
-        "name": "Ylläs Express",
         "hours": "10:00-17:00"
       },
       {
