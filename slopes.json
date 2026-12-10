@@ -1,23 +1,18 @@
 {
-  "updated": "2026-12-09T17:48:34Z",
+  "updated": "2026-12-10T04:54:43Z",
   "levi": {
-    "updated": "2026-12-09T17:48:36Z",
+    "updated": "2026-12-10T04:54:45Z",
     "slopesOpen": 0,
     "slopesTotal": 44,
-    "liftsOpen": 1,
+    "liftsOpen": 0,
     "liftsTotal": 28,
     "snowDepthCm": 21,
     "openSlopes": [],
-    "openLifts": [
-      {
-        "name": "Express gondoli",
-        "hours": "09:30-23:00"
-      }
-    ],
+    "openLifts": [],
     "source": "https://levi-CloudProd-agent.frendsapp.com/api/statistics/v1/today"
   },
   "yllas": {
-    "updated": "2026-12-09T17:48:44Z",
+    "updated": "2026-12-10T04:54:51Z",
     "slopesOpen": 7,
     "liftsOpen": 7,
     "openSlopes": [
