@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-11T07:50:29Z",
+  "updated": "2026-12-11T09:56:58Z",
   "levi": {
-    "updated": "2026-12-11T07:50:30Z",
-    "slopesOpen": 10,
+    "updated": "2026-12-11T09:56:59Z",
+    "slopesOpen": 9,
     "slopesTotal": 44,
     "liftsOpen": 12,
     "liftsTotal": 28,
@@ -36,11 +36,6 @@
       {
         "name": "W.2",
         "difficulty": "red",
-        "hours": "09:30-18:00"
-      },
-      {
-        "name": "G.1",
-        "difficulty": "blue",
         "hours": "09:30-18:00"
       },
       {
@@ -112,7 +107,7 @@
     "source": "https://levi-CloudProd-agent.frendsapp.com/api/statistics/v1/today"
   },
   "yllas": {
-    "updated": "2026-12-11T07:50:34Z",
+    "updated": "2026-12-11T09:57:03Z",
     "slopesOpen": 7,
     "liftsOpen": 7,
     "openSlopes": [
