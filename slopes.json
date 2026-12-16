@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-16T08:52:21Z",
+  "updated": "2026-12-16T11:53:51Z",
   "levi": {
-    "updated": "2026-12-16T08:52:22Z",
+    "updated": "2026-12-16T11:53:52Z",
     "slopesOpen": 11,
     "slopesTotal": 44,
     "liftsOpen": 12,
@@ -117,9 +117,9 @@
     "source": "https://levi-CloudProd-agent.frendsapp.com/api/statistics/v1/today"
   },
   "yllas": {
-    "updated": "2026-12-16T08:52:26Z",
-    "slopesOpen": 11,
-    "liftsOpen": 10,
+    "updated": "2026-12-16T11:53:56Z",
+    "slopesOpen": 12,
+    "liftsOpen": 11,
     "openSlopes": [
       {
         "name": "Paten rinne (valaistu, lumetettu)",
@@ -141,9 +141,14 @@
         "hours": "10:00-19:00"
       },
       {
+        "name": "Fis-vauhtirinne (valaistu, lumetettu)",
+        "difficulty": "red",
+        "hours": "10:00-19:00"
+      },
+      {
         "name": "Koulurinne (valaistu, lumetettu)",
         "difficulty": "blue",
-        "hours": "10:00-19:00"
+        "hours": "10:00-17:00"
       },
       {
         "name": "Veikan rinne (lumetettu, valaistu)",
@@ -179,6 +184,10 @@
     "openLifts": [
       {
         "name": "Tenava",
+        "hours": "10:00-17:00"
+      },
+      {
+        "name": "Ylläs 1 ja 2",
         "hours": "10:00-19:00"
       },
       {
