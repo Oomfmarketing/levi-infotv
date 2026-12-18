@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-18T09:51:43Z",
+  "updated": "2026-12-18T10:50:22Z",
   "levi": {
-    "updated": "2026-12-18T09:51:44Z",
+    "updated": "2026-12-18T10:50:23Z",
     "slopesOpen": 12,
     "slopesTotal": 44,
     "liftsOpen": 13,
@@ -126,9 +126,9 @@
     "source": "https://levi-CloudProd-agent.frendsapp.com/api/statistics/v1/today"
   },
   "yllas": {
-    "updated": "2026-12-18T09:51:48Z",
+    "updated": "2026-12-18T10:50:27Z",
     "slopesOpen": 14,
-    "liftsOpen": 10,
+    "liftsOpen": 11,
     "openSlopes": [
       {
         "name": "Paten rinne (valaistu, lumetettu)",
@@ -234,6 +234,10 @@
       {
         "name": "Ylläs Express",
         "hours": "10:00-19:00"
+      },
+      {
+        "name": "Ylläs 1 Gondoli",
+        "hours": "10:00-18:45"
       },
       {
         "name": "Ylläs Kids South/ Taikamatto",
