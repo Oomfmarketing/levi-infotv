@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-18T08:50:18Z",
+  "updated": "2026-12-18T09:51:43Z",
   "levi": {
-    "updated": "2026-12-18T08:50:19Z",
+    "updated": "2026-12-18T09:51:44Z",
     "slopesOpen": 12,
     "slopesTotal": 44,
-    "liftsOpen": 12,
+    "liftsOpen": 13,
     "liftsTotal": 28,
     "snowDepthCm": 23,
     "openSlopes": [
@@ -117,12 +117,16 @@
       {
         "name": "Gondoli 2000",
         "hours": "09:30-18:00"
+      },
+      {
+        "name": "Levi Six",
+        "hours": "09:30-18:00"
       }
     ],
     "source": "https://levi-CloudProd-agent.frendsapp.com/api/statistics/v1/today"
   },
   "yllas": {
-    "updated": "2026-12-18T08:50:23Z",
+    "updated": "2026-12-18T09:51:48Z",
     "slopesOpen": 14,
     "liftsOpen": 10,
     "openSlopes": [
