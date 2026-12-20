@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-20T08:53:35Z",
+  "updated": "2026-12-20T09:48:32Z",
   "levi": {
-    "updated": "2026-12-20T08:53:35Z",
+    "updated": "2026-12-20T09:48:34Z",
     "slopesOpen": 12,
     "slopesTotal": 44,
-    "liftsOpen": 13,
+    "liftsOpen": 14,
     "liftsTotal": 28,
     "snowDepthCm": 23,
     "openSlopes": [
@@ -115,6 +115,10 @@
         "hours": "09:30-18:00"
       },
       {
+        "name": "Leevilandia – Family Park sompahissi 2",
+        "hours": "09:30-18:00"
+      },
+      {
         "name": "Levi West",
         "hours": "09:30-18:00"
       },
@@ -126,9 +130,9 @@
     "source": "https://levi-CloudProd-agent.frendsapp.com/api/statistics/v1/today"
   },
   "yllas": {
-    "updated": "2026-12-20T08:53:40Z",
-    "slopesOpen": 19,
-    "liftsOpen": 12,
+    "updated": "2026-12-20T09:48:38Z",
+    "slopesOpen": 20,
+    "liftsOpen": 13,
     "openSlopes": [
       {
         "name": "Jokeririnne 2 (valaistu, lumetettu)",
@@ -179,6 +183,11 @@
       },
       {
         "name": "Aleksin rinne (valaistu, lumetettu)",
+        "difficulty": "blue",
+        "hours": "10:00-19:00"
+      },
+      {
+        "name": "Pomppurinne (Mini Park) (lumetettu, valaistu)",
         "difficulty": "blue",
         "hours": "10:00-19:00"
       },
@@ -267,6 +276,10 @@
       {
         "name": "Ylläs Express",
         "hours": "10:00-19:00"
+      },
+      {
+        "name": "Ylläs 1 Gondoli",
+        "hours": "10:00-18:45"
       },
       {
         "name": "Ylläs Kids South/ Taikamatto",
