@@ -1,95 +1,95 @@
 {
- "checked": "2026-12-04T05:14Z",
+ "checked": "2026-12-21T12:01Z",
  "cams": {
   "LwihxyJ4V20": {
    "loc": "lapland",
    "name": "Zero Point",
    "state": "unknown",
-   "reason": "This video is unavailable"
+   "reason": "YouTube bot check"
   },
   "89vRm9bb9_c": {
    "loc": "levi",
    "name": "South Point",
    "state": "unknown",
-   "reason": "This video is unavailable"
+   "reason": "YouTube bot check"
   },
   "X7tdyNFpp1g": {
    "loc": "lapland",
    "name": "Village View",
    "state": "unknown",
-   "reason": "This video is unavailable"
+   "reason": "YouTube bot check"
   },
   "gehi4YiVYdY": {
    "loc": "lapland",
    "name": "Levi Black",
    "state": "unknown",
-   "reason": "This video is unavailable"
+   "reason": "YouTube bot check"
   },
   "jQrqWYe5Cn4": {
    "loc": "levi",
    "name": "Levi West",
    "state": "unknown",
-   "reason": "This video is unavailable"
+   "reason": "YouTube bot check"
   },
   "Wr9b5aYA4mI": {
    "loc": "levi",
    "name": "Glacier Express",
    "state": "unknown",
-   "reason": "This video is unavailable"
+   "reason": "YouTube bot check"
   },
   "eXDCi75TjM8": {
    "loc": "levi",
    "name": "Top of Levi",
    "state": "unknown",
-   "reason": "This video is unavailable"
+   "reason": "YouTube bot check"
   },
   "hWN0iCg8pDY": {
    "loc": "levi",
    "name": "Lifts 13 & 14",
    "state": "unknown",
-   "reason": "This video is unavailable"
+   "reason": "YouTube bot check"
   },
   "EmoTKMm5sDI": {
    "loc": "levi",
    "name": "Elves Village",
    "state": "unknown",
-   "reason": "This video is unavailable"
+   "reason": "YouTube bot check"
   },
   "9NxBGQUb1oY": {
    "loc": "levi",
    "name": "Aurora Cam",
    "state": "offline",
-   "reason": "This live stream recording is not available."
+   "reason": "This live stream recording is not available. (kept from last check)"
   },
   "PeLTbbI2i6U": {
    "loc": "yllas",
    "name": "Gondola",
    "state": "unknown",
-   "reason": "This video is unavailable"
+   "reason": "YouTube bot check"
   },
   "ptZhHJtTqRY": {
    "loc": "yllas",
    "name": "Chairlift",
    "state": "unknown",
-   "reason": "This video is unavailable"
+   "reason": "YouTube bot check"
   },
   "5Oda5wfGpvw": {
    "loc": "yllas",
    "name": "Summit",
    "state": "unknown",
-   "reason": "This video is unavailable"
+   "reason": "YouTube bot check"
   },
   "GnOIWxtAhaw": {
    "loc": "lapland",
    "name": "Santa Claus Village",
    "state": "unknown",
-   "reason": "This video is unavailable"
+   "reason": "YouTube bot check"
   },
   "wT8Zhh9MBEE": {
    "loc": "rovaniemi",
    "name": "Apukka Resort",
    "state": "unknown",
-   "reason": "This video is unavailable"
+   "reason": "YouTube bot check"
   },
   "LMZQ7eFhm58": {
    "loc": "helsinki",
@@ -101,19 +101,19 @@
    "loc": "helsinki",
    "name": "South Harbour",
    "state": "unknown",
-   "reason": "This video is unavailable"
+   "reason": "YouTube bot check"
   },
   "6hPWq2IG08M": {
    "loc": "helsinki",
    "name": "West Harbour S",
    "state": "unknown",
-   "reason": "This video is unavailable"
+   "reason": "YouTube bot check"
   },
   "JnJhFYhIjFs": {
    "loc": "helsinki",
    "name": "West Harbour N",
    "state": "unknown",
-   "reason": "This video is unavailable"
+   "reason": "YouTube bot check"
   }
  }
 }
