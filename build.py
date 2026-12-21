@@ -35,7 +35,7 @@ LOCATIONS = {
     'name': 'Levi', 'lat': 67.8009, 'lon': 24.8009, 'region': 'Kittilä, Lapland, Finland',
     'type': 'SkiResort', 'elevation': 531, 'wiki': 'https://en.wikipedia.org/wiki/Levi,_Finland',
     'title': 'Levi Live Webcams, Weather, Slopes & Northern Lights — LeviTV',
-    'desc': 'Watch Levi live: 10 webcams including an aurora cam, weather now, 5-day forecast, '
+    'desc': 'Watch Levi live: 9 webcams including an aurora cam, weather now, 5-day forecast, '
             'open slopes, northern lights (Kp) and daylight in Finnish Lapland.',
     'h1': 'Levi live webcams, weather, slopes and northern lights',
     'intro': [
@@ -46,7 +46,7 @@ LOCATIONS = {
     ],
     'cams_title': 'Live cameras in Levi',
     'cams': ['Zero Point (Levi Center)', 'South Point (South Slopes)', 'Village View', 'Levi Black (Gondola Area)',
-             'Levi West (West Slopes)', 'Glacier Express', 'Top of Levi (summit, 531 m)',
+             'Levi West (West Slopes)', 'Top of Levi (summit, 531 m)',
              'Lifts 13 & 14 (North)', 'Elves Village (Tonttula)', 'Aurora Cam (Levi Igloos)'],
     'data': [
       ('Weather now', 'the current hour of the Finnish Meteorological Institute (FMI) forecast for Levi village'),
@@ -57,7 +57,7 @@ LOCATIONS = {
     ],
     'faq': [
       ('Where can I watch Levi webcams live?',
-       'On LeviTV (levitv.com/levi/). It rotates through 10 live cameras around Levi Fell — Levi Center, the slopes, '
+       'On LeviTV (levitv.com/levi/). It rotates through 9 live cameras around Levi Fell — Levi Center, the slopes, '
        'the gondola area, the summit and an aurora camera — and you can pick a single camera on your phone.'),
       ('What is the weather in Levi right now?',
        'LeviTV shows the current weather in Levi village from the Finnish Meteorological Institute (FMI) forecast, '
@@ -77,11 +77,11 @@ LOCATIONS = {
        'live streams, weather comes from FMI and aurora data from NOAA. For tickets, slopes and events see levi.fi.'),
     ],
     'fi_title': 'Levi live — webkamerat, sää ja revontulet',
-    'fi': 'LeviTV näyttää Levin reaaliajassa: 10 live-kameraa Levitunturilta (myös revontulikamera), Levin sää nyt ja '
+    'fi': 'LeviTV näyttää Levin reaaliajassa: 9 live-kameraa Levitunturilta (myös revontulikamera), Levin sää nyt ja '
           '5 päivän ennuste (Ilmatieteen laitos), avoimet rinteet ja hissit, revontuliennuste (Kp-indeksi) sekä auringonnousu ja -lasku.',
     'fi_faq': [
       ('Missä näen Levin webkamerat livenä?',
-       'LeviTV:ssä (levitv.com/levi/). Sivu kierrättää 10 live-kameraa Levitunturilta: Levin keskusta, rinteet, '
+       'LeviTV:ssä (levitv.com/levi/). Sivu kierrättää 9 live-kameraa Levitunturilta: Levin keskusta, rinteet, '
        'gondolialue, huippu ja revontulikamera. Puhelimella voit valita yksittäisen kameran.'),
       ('Mikä on Levin sää nyt?',
        'LeviTV näyttää Levin kylän sään nyt Ilmatieteen laitoksen ennusteesta: lämpötilan, '
