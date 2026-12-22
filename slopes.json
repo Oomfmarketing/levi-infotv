@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-22T13:51:42Z",
+  "updated": "2026-12-22T14:53:50Z",
   "levi": {
-    "updated": "2026-12-22T13:51:43Z",
-    "slopesOpen": 12,
+    "updated": "2026-12-22T14:53:51Z",
+    "slopesOpen": 13,
     "slopesTotal": 44,
     "liftsOpen": 14,
     "liftsTotal": 28,
@@ -25,6 +25,11 @@
       },
       {
         "name": "8.4",
+        "difficulty": "blue",
+        "hours": "09:30-18:00"
+      },
+      {
+        "name": "9.1 Junior Park",
         "difficulty": "blue",
         "hours": "09:30-18:00"
       },
@@ -130,7 +135,7 @@
     "source": "https://levi-CloudProd-agent.frendsapp.com/api/statistics/v1/today"
   },
   "yllas": {
-    "updated": "2026-12-22T13:51:47Z",
+    "updated": "2026-12-22T14:53:56Z",
     "slopesOpen": 19,
     "liftsOpen": 13,
     "openSlopes": [
