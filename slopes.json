@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-23T07:56:07Z",
+  "updated": "2026-12-23T09:52:16Z",
   "levi": {
-    "updated": "2026-12-23T07:56:08Z",
+    "updated": "2026-12-23T09:52:16Z",
     "slopesOpen": 22,
     "slopesTotal": 44,
-    "liftsOpen": 15,
+    "liftsOpen": 17,
     "liftsTotal": 28,
     "snowDepthCm": 23,
     "openSlopes": [
@@ -173,6 +173,14 @@
         "hours": "09:30-18:00"
       },
       {
+        "name": "Vesirikka-autto",
+        "hours": "09:30-18:00"
+      },
+      {
+        "name": "Tunneli",
+        "hours": "09:30-18:00"
+      },
+      {
         "name": "Levi Six",
         "hours": "09:30-18:00"
       },
@@ -184,7 +192,7 @@
     "source": "https://levi-CloudProd-agent.frendsapp.com/api/statistics/v1/today"
   },
   "yllas": {
-    "updated": "2026-12-23T07:56:12Z",
+    "updated": "2026-12-23T09:52:21Z",
     "slopesOpen": 21,
     "liftsOpen": 14,
     "openSlopes": [
