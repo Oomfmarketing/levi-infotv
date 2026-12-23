@@ -1,53 +1,53 @@
 {
- "checked": "2026-12-22T11:38Z",
+ "checked": "2026-12-23T11:29Z",
  "cams": {
   "LwihxyJ4V20": {
    "loc": "lapland",
    "name": "Zero Point",
    "state": "unknown",
-   "reason": "This video is unavailable"
+   "reason": "Video unavailable"
   },
   "89vRm9bb9_c": {
    "loc": "levi",
    "name": "South Point",
    "state": "unknown",
-   "reason": "This video is unavailable"
+   "reason": "Video unavailable"
   },
   "X7tdyNFpp1g": {
    "loc": "lapland",
    "name": "Village View",
    "state": "unknown",
-   "reason": "This video is unavailable"
+   "reason": "Video unavailable"
   },
   "gehi4YiVYdY": {
    "loc": "lapland",
    "name": "Levi Black",
    "state": "unknown",
-   "reason": "This video is unavailable"
+   "reason": "Video unavailable"
   },
   "jQrqWYe5Cn4": {
    "loc": "levi",
    "name": "Levi West",
    "state": "unknown",
-   "reason": "This video is unavailable"
+   "reason": "Video unavailable"
   },
   "eXDCi75TjM8": {
    "loc": "levi",
    "name": "Top of Levi",
    "state": "unknown",
-   "reason": "This video is unavailable"
+   "reason": "Video unavailable"
   },
   "hWN0iCg8pDY": {
    "loc": "levi",
    "name": "Lifts 13 & 14",
    "state": "unknown",
-   "reason": "This video is unavailable"
+   "reason": "Video unavailable"
   },
   "EmoTKMm5sDI": {
    "loc": "levi",
    "name": "Elves Village",
    "state": "unknown",
-   "reason": "This video is unavailable"
+   "reason": "Video unavailable"
   },
   "9NxBGQUb1oY": {
    "loc": "levi",
@@ -59,31 +59,31 @@
    "loc": "yllas",
    "name": "Gondola",
    "state": "unknown",
-   "reason": "This video is unavailable"
+   "reason": "Video unavailable"
   },
   "ptZhHJtTqRY": {
    "loc": "yllas",
    "name": "Chairlift",
    "state": "unknown",
-   "reason": "This video is unavailable"
+   "reason": "Video unavailable"
   },
   "5Oda5wfGpvw": {
    "loc": "yllas",
    "name": "Summit",
    "state": "unknown",
-   "reason": "This video is unavailable"
+   "reason": "Video unavailable"
   },
   "GnOIWxtAhaw": {
    "loc": "lapland",
    "name": "Santa Claus Village",
    "state": "unknown",
-   "reason": "This video is unavailable"
+   "reason": "Video unavailable"
   },
   "wT8Zhh9MBEE": {
    "loc": "rovaniemi",
    "name": "Apukka Resort",
    "state": "unknown",
-   "reason": "This video is unavailable"
+   "reason": "Video unavailable"
   },
   "LMZQ7eFhm58": {
    "loc": "helsinki",
@@ -95,19 +95,19 @@
    "loc": "helsinki",
    "name": "South Harbour",
    "state": "unknown",
-   "reason": "This video is unavailable"
+   "reason": "Video unavailable"
   },
   "6hPWq2IG08M": {
    "loc": "helsinki",
    "name": "West Harbour S",
    "state": "unknown",
-   "reason": "This video is unavailable"
+   "reason": "Video unavailable"
   },
   "JnJhFYhIjFs": {
    "loc": "helsinki",
    "name": "West Harbour N",
    "state": "unknown",
-   "reason": "This video is unavailable"
+   "reason": "Video unavailable"
   }
  }
 }
