@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-23T11:54:59Z",
+  "updated": "2026-12-23T13:48:43Z",
   "levi": {
-    "updated": "2026-12-23T11:55:00Z",
+    "updated": "2026-12-23T13:48:44Z",
     "slopesOpen": 22,
     "slopesTotal": 44,
-    "liftsOpen": 17,
+    "liftsOpen": 15,
     "liftsTotal": 28,
     "snowDepthCm": 23,
     "openSlopes": [
@@ -137,10 +137,6 @@
         "hours": "09:30-19:00"
       },
       {
-        "name": "South tuolihissi",
-        "hours": "09:30-18:00"
-      },
-      {
         "name": "Sunny Express",
         "hours": "09:30-18:00"
       },
@@ -169,10 +165,6 @@
         "hours": "09:30-18:00"
       },
       {
-        "name": "Gondoli 2000",
-        "hours": "09:30-18:00"
-      },
-      {
         "name": "Vesirikka-autto",
         "hours": "09:30-18:00"
       },
@@ -192,7 +184,7 @@
     "source": "https://levi-CloudProd-agent.frendsapp.com/api/statistics/v1/today"
   },
   "yllas": {
-    "updated": "2026-12-23T11:55:11Z",
+    "updated": "2026-12-23T13:48:48Z",
     "slopesOpen": 21,
     "liftsOpen": 14,
     "openSlopes": [
