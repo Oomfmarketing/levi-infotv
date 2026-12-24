@@ -1,180 +1,357 @@
 {
-  "updated": "2026-12-24T06:55:29Z",
+  "updated": "2026-12-24T07:48:04Z",
   "levi": {
-    "updated": "2026-12-24T06:55:30Z",
-    "slopesOpen": 0,
+    "updated": "2026-12-24T07:48:05Z",
+    "slopesOpen": 23,
     "slopesTotal": 44,
-    "liftsOpen": 0,
+    "liftsOpen": 15,
     "liftsTotal": 28,
     "snowDepthCm": 23,
-    "openSlopes": [],
-    "openLifts": [],
+    "openSlopes": [
+      {
+        "name": "E.1",
+        "difficulty": "red",
+        "hours": "09:30-15:00"
+      },
+      {
+        "name": "N.1",
+        "difficulty": "red",
+        "hours": "09:30-15:00"
+      },
+      {
+        "name": "8.3",
+        "difficulty": "blue",
+        "hours": "09:30-15:00"
+      },
+      {
+        "name": "8.4",
+        "difficulty": "blue",
+        "hours": "09:30-15:00"
+      },
+      {
+        "name": "9.1 Junior Park",
+        "difficulty": "blue",
+        "hours": "09:30-15:00"
+      },
+      {
+        "name": "W.1",
+        "difficulty": "red",
+        "hours": "09:30-15:00"
+      },
+      {
+        "name": "W.2",
+        "difficulty": "red",
+        "hours": "09:30-15:00"
+      },
+      {
+        "name": "W.3",
+        "difficulty": "red",
+        "hours": "09:30-15:00"
+      },
+      {
+        "name": "G.1",
+        "difficulty": "blue",
+        "hours": "09:30-15:00"
+      },
+      {
+        "name": "G.2",
+        "difficulty": "black",
+        "hours": "09:30-15:00"
+      },
+      {
+        "name": "G.3",
+        "difficulty": "blue",
+        "hours": "09:30-15:00"
+      },
+      {
+        "name": "13.2",
+        "difficulty": "red",
+        "hours": "09:30-15:00"
+      },
+      {
+        "name": "13.3",
+        "difficulty": "black",
+        "hours": "09:30-15:00"
+      },
+      {
+        "name": "Alpine Training Park",
+        "difficulty": "red",
+        "hours": "09:30-15:00"
+      },
+      {
+        "name": "13.4",
+        "difficulty": "red",
+        "hours": "09:30-15:00"
+      },
+      {
+        "name": "14.1",
+        "difficulty": "red",
+        "hours": "09:30-15:00"
+      },
+      {
+        "name": "14.2",
+        "difficulty": "red",
+        "hours": "09:30-15:00"
+      },
+      {
+        "name": "14.3",
+        "difficulty": "blue",
+        "hours": "09:30-15:00"
+      },
+      {
+        "name": "6.1",
+        "difficulty": "red",
+        "hours": "09:30-15:00"
+      },
+      {
+        "name": "6.2",
+        "difficulty": "red",
+        "hours": "09:30-15:00"
+      },
+      {
+        "name": "7.1",
+        "difficulty": "blue",
+        "hours": "09:30-15:00"
+      },
+      {
+        "name": "7.3",
+        "difficulty": "red",
+        "hours": "09:30-15:00"
+      },
+      {
+        "name": "7.5",
+        "difficulty": "red",
+        "hours": "09:30-15:00"
+      }
+    ],
+    "openLifts": [
+      {
+        "name": "Express gondoli",
+        "hours": "09:30-15:00"
+      },
+      {
+        "name": "North tuolihissi",
+        "hours": "09:30-15:00"
+      },
+      {
+        "name": "Glacier Express",
+        "hours": "09:30-15:00"
+      },
+      {
+        "name": "Eturinteiden sompa",
+        "hours": "09:30-15:00"
+      },
+      {
+        "name": "South tuolihissi",
+        "hours": "09:30-15:00"
+      },
+      {
+        "name": "Sunny Express",
+        "hours": "09:30-15:00"
+      },
+      {
+        "name": "Etelän sompahissi",
+        "hours": "09:30-15:00"
+      },
+      {
+        "name": "Leevilandia – Family Park mattohissi 1",
+        "hours": "09:30-15:00"
+      },
+      {
+        "name": "Leevilandia – Family Park mattohissi 2",
+        "hours": "09:30-15:00"
+      },
+      {
+        "name": "Leevilandia – Family Park sompahissi 1",
+        "hours": "09:30-15:00"
+      },
+      {
+        "name": "Leevilandia – Family Park sompahissi 2",
+        "hours": "09:30-15:00"
+      },
+      {
+        "name": "Levi West",
+        "hours": "09:30-15:00"
+      },
+      {
+        "name": "Vesirikka-autto",
+        "hours": "09:30-15:00"
+      },
+      {
+        "name": "Tunneli",
+        "hours": "09:30-15:00"
+      },
+      {
+        "name": "Levi Six",
+        "hours": "09:30-15:00"
+      }
+    ],
     "source": "https://levi-CloudProd-agent.frendsapp.com/api/statistics/v1/today"
   },
   "yllas": {
-    "updated": "2026-12-24T06:55:34Z",
+    "updated": "2026-12-24T07:48:09Z",
     "slopesOpen": 21,
     "liftsOpen": 14,
     "openSlopes": [
       {
         "name": "Jokeririnne 2 (valaistu, lumetettu)",
         "difficulty": "blue",
-        "hours": "10:00-17:00"
+        "hours": "10:00-15:00"
       },
       {
         "name": "Yhdysrinne 3 (valaistu, lumetettu)",
         "difficulty": "blue",
-        "hours": "10:00-17:00"
+        "hours": "10:00-15:00"
       },
       {
         "name": "Paten rinne (valaistu, lumetettu)",
         "difficulty": "blue",
-        "hours": "10:00-19:00"
+        "hours": "10:00-15:00"
       },
       {
         "name": "Kulkuri Snow-Kart (valaistu, lumetettu)",
-        "hours": "10:00-18:30"
+        "hours": "10:00-14:30"
       },
       {
         "name": "Joutsenrinne (valaistu, lumetettu)",
         "difficulty": "green",
-        "hours": "10:00-19:00"
+        "hours": "10:00-15:00"
       },
       {
         "name": "Go Snow-Kart (valaistu,lumetettu)",
-        "hours": "10:00-18:30"
+        "hours": "10:00-14:30"
       },
       {
         "name": "Perherinne (valaistu, lumetettu)",
         "difficulty": "green",
-        "hours": "10:00-19:00"
+        "hours": "10:00-15:00"
       },
       {
         "name": "Fis-vauhtirinne (valaistu, lumetettu)",
         "difficulty": "red",
-        "hours": "10:00-19:00"
+        "hours": "10:00-15:00"
       },
       {
         "name": "Koulurinne (valaistu, lumetettu)",
         "difficulty": "blue",
-        "hours": "10:00-17:00"
+        "hours": "10:00-15:00"
       },
       {
         "name": "Flow Snow-Kart (lumetettu)",
-        "hours": "10:00-18:30"
+        "hours": "10:00-14:30"
       },
       {
         "name": "Aleksin rinne (valaistu, lumetettu)",
         "difficulty": "blue",
-        "hours": "10:00-19:00"
+        "hours": "10:00-15:00"
       },
       {
         "name": "Pomppurinne (Mini Park) (lumetettu, valaistu)",
         "difficulty": "blue",
-        "hours": "10:00-19:00"
+        "hours": "10:00-15:00"
       },
       {
         "name": "Veikan rinne (lumetettu, valaistu)",
         "difficulty": "blue",
-        "hours": "10:00-19:00"
+        "hours": "10:00-15:00"
       },
       {
         "name": "Gondolirinne (valaistu, lumetettu)",
         "difficulty": "red",
-        "hours": "10:00-19:00"
+        "hours": "10:00-15:00"
       },
       {
         "name": "Täyspitkä (valaistu, lumetettu)",
         "difficulty": "red",
-        "hours": "09:00-19:00"
+        "hours": "09:00-15:00"
       },
       {
         "name": "Vekkulirinne 1 (valaistu, lumetettu)",
         "difficulty": "green",
-        "hours": "10:00-19:00"
+        "hours": "10:00-15:00"
       },
       {
         "name": "Vekkulirinne 2 (valaistu, lumetettu)",
         "difficulty": "green",
-        "hours": "10:00-19:00"
+        "hours": "10:00-15:00"
       },
       {
         "name": "Tekniikkarinne (valaistu, lumetettu)",
         "difficulty": "blue",
-        "hours": "10:00-19:00"
+        "hours": "10:00-15:00"
       },
       {
         "name": "Ylläs Snow Park (valaistu, lumetettu)",
         "difficulty": "blue",
-        "hours": "10:00-19:00"
+        "hours": "10:00-15:00"
       },
       {
         "name": "Auringonlasku (valaistu, lumetettu)",
         "difficulty": "blue",
-        "hours": "10:00-19:00"
+        "hours": "10:00-15:00"
       },
       {
         "name": "Aurinkorinne (valaistu, lumetettu)",
         "difficulty": "red",
-        "hours": "10:00-17:00"
+        "hours": "10:00-15:00"
       }
     ],
     "openLifts": [
       {
         "name": "Tenava",
-        "hours": "10:00-17:00"
+        "hours": "10:00-15:00"
       },
       {
         "name": "Ylläs 1 ja 2",
-        "hours": "10:00-19:00"
+        "hours": "10:00-15:00"
       },
       {
         "name": "Jokeri 1 ja 2",
-        "hours": "10:00-17:00"
+        "hours": "10:00-15:00"
       },
       {
         "name": "Perhe",
-        "hours": "10:00-19:00"
+        "hours": "10:00-15:00"
       },
       {
         "name": "Jokeri-Pokeri",
-        "hours": "10:00-19:00"
+        "hours": "10:00-15:00"
       },
       {
         "name": "Kulkuri",
-        "hours": "10:00-19:00"
+        "hours": "10:00-15:00"
       },
       {
         "name": "Ylläs Kids North",
-        "hours": "10:00-19:00"
+        "hours": "10:00-15:00"
       },
       {
         "name": "Vekkuli",
-        "hours": "10:00-19:00"
+        "hours": "10:00-15:00"
       },
       {
         "name": "Saaga",
-        "hours": "10:00-17:00"
+        "hours": "10:00-15:00"
       },
       {
         "name": "Perhe",
-        "hours": "10:00-19:00"
+        "hours": "10:00-15:00"
       },
       {
         "name": "Ylläs Express",
-        "hours": "10:00-19:00"
+        "hours": "10:00-15:00"
       },
       {
         "name": "Aurinko",
-        "hours": "10:00-17:00"
+        "hours": "10:00-15:00"
       },
       {
         "name": "Ylläs 1 Gondoli",
-        "hours": "10:00-18:45"
+        "hours": "10:00-14:45"
       },
       {
         "name": "Ylläs Kids South/ Taikamatto",
-        "hours": "10:00-19:00"
+        "hours": "10:00-15:00"
       }
     ],
     "source": "https://ski.yllas.fi/rinteet-ja-hissit/rinnekartta/"
