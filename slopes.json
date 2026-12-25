@@ -1,18 +1,208 @@
 {
-  "updated": "2026-12-25T07:56:03Z",
+  "updated": "2026-12-25T10:53:23Z",
   "levi": {
-    "updated": "2026-12-25T07:56:05Z",
-    "slopesOpen": 0,
+    "updated": "2026-12-25T10:53:24Z",
+    "slopesOpen": 24,
     "slopesTotal": 44,
-    "liftsOpen": 0,
+    "liftsOpen": 17,
     "liftsTotal": 28,
     "snowDepthCm": 23,
-    "openSlopes": [],
-    "openLifts": [],
+    "openSlopes": [
+      {
+        "name": "E.1",
+        "difficulty": "red",
+        "hours": "12:00-19:00"
+      },
+      {
+        "name": "N.1",
+        "difficulty": "red",
+        "hours": "12:00-19:00"
+      },
+      {
+        "name": "4.1",
+        "difficulty": "blue",
+        "hours": "12:00-18:00"
+      },
+      {
+        "name": "8.3",
+        "difficulty": "blue",
+        "hours": "12:00-18:00"
+      },
+      {
+        "name": "8.4",
+        "difficulty": "blue",
+        "hours": "12:00-18:00"
+      },
+      {
+        "name": "9.1 Junior Park",
+        "difficulty": "blue",
+        "hours": "12:00-18:00"
+      },
+      {
+        "name": "W.1",
+        "difficulty": "red",
+        "hours": "12:00-18:00"
+      },
+      {
+        "name": "W.2",
+        "difficulty": "red",
+        "hours": "12:00-18:00"
+      },
+      {
+        "name": "W.3",
+        "difficulty": "red",
+        "hours": "12:00-18:00"
+      },
+      {
+        "name": "G.1",
+        "difficulty": "blue",
+        "hours": "12:00-18:00"
+      },
+      {
+        "name": "G.2",
+        "difficulty": "black",
+        "hours": "12:00-18:00"
+      },
+      {
+        "name": "G.3",
+        "difficulty": "blue",
+        "hours": "12:00-18:00"
+      },
+      {
+        "name": "13.2",
+        "difficulty": "red",
+        "hours": "12:00-18:00"
+      },
+      {
+        "name": "13.3",
+        "difficulty": "black",
+        "hours": "12:00-18:00"
+      },
+      {
+        "name": "Alpine Training Park",
+        "difficulty": "red",
+        "hours": "12:00-18:00"
+      },
+      {
+        "name": "13.4",
+        "difficulty": "red",
+        "hours": "12:00-18:00"
+      },
+      {
+        "name": "14.1",
+        "difficulty": "red",
+        "hours": "12:00-18:00"
+      },
+      {
+        "name": "14.2",
+        "difficulty": "red",
+        "hours": "12:00-18:00"
+      },
+      {
+        "name": "14.3",
+        "difficulty": "blue",
+        "hours": "12:00-18:00"
+      },
+      {
+        "name": "6.1",
+        "difficulty": "red",
+        "hours": "12:00-18:00"
+      },
+      {
+        "name": "6.2",
+        "difficulty": "red",
+        "hours": "12:00-18:00"
+      },
+      {
+        "name": "7.1",
+        "difficulty": "blue",
+        "hours": "12:00-18:00"
+      },
+      {
+        "name": "7.3",
+        "difficulty": "red",
+        "hours": "12:00-18:00"
+      },
+      {
+        "name": "7.5",
+        "difficulty": "red",
+        "hours": "12:00-18:00"
+      }
+    ],
+    "openLifts": [
+      {
+        "name": "Express gondoli",
+        "hours": "12:00-23:00"
+      },
+      {
+        "name": "North tuolihissi",
+        "hours": "12:00-19:00"
+      },
+      {
+        "name": "Glacier Express",
+        "hours": "12:00-19:00"
+      },
+      {
+        "name": "Eturinteiden sompa",
+        "hours": "12:00-19:00"
+      },
+      {
+        "name": "South tuolihissi",
+        "hours": "12:00-18:00"
+      },
+      {
+        "name": "Sunny Express",
+        "hours": "12:00-18:00"
+      },
+      {
+        "name": "Etelän sompahissi",
+        "hours": "12:00-18:00"
+      },
+      {
+        "name": "Leevilandia – Family Park mattohissi 1",
+        "hours": "12:00-18:00"
+      },
+      {
+        "name": "Leevilandia – Family Park mattohissi 2",
+        "hours": "12:00-18:00"
+      },
+      {
+        "name": "Leevilandia – Family Park sompahissi 1",
+        "hours": "12:00-18:00"
+      },
+      {
+        "name": "Leevilandia – Family Park sompahissi 2",
+        "hours": "12:00-18:00"
+      },
+      {
+        "name": "Levi West",
+        "hours": "12:00-18:00"
+      },
+      {
+        "name": "Gondoli 2000",
+        "hours": "12:00-18:00"
+      },
+      {
+        "name": "Vesirikka-autto",
+        "hours": "12:00-18:00"
+      },
+      {
+        "name": "Tunneli",
+        "hours": "12:00-18:00"
+      },
+      {
+        "name": "Levi Six",
+        "hours": "12:00-18:00"
+      },
+      {
+        "name": "Utsuvaara",
+        "hours": "12:00-18:00"
+      }
+    ],
     "source": "https://levi-CloudProd-agent.frendsapp.com/api/statistics/v1/today"
   },
   "yllas": {
-    "updated": "2026-12-25T07:56:09Z",
+    "updated": "2026-12-25T10:53:28Z",
     "slopesOpen": 21,
     "liftsOpen": 14,
     "openSlopes": [
