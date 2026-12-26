@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-26T07:51:15Z",
+  "updated": "2026-12-26T09:50:56Z",
   "levi": {
-    "updated": "2026-12-26T07:51:15Z",
-    "slopesOpen": 24,
+    "updated": "2026-12-26T09:50:57Z",
+    "slopesOpen": 23,
     "slopesTotal": 44,
-    "liftsOpen": 16,
+    "liftsOpen": 17,
     "liftsTotal": 28,
     "snowDepthCm": 30,
     "openSlopes": [
@@ -122,11 +122,6 @@
         "name": "7.3",
         "difficulty": "red",
         "hours": "09:30-18:00"
-      },
-      {
-        "name": "7.5",
-        "difficulty": "red",
-        "hours": "09:30-18:00"
       }
     ],
     "openLifts": [
@@ -151,11 +146,11 @@
         "hours": "09:30-18:00"
       },
       {
-        "name": "Etelän sompahissi",
+        "name": "Sunny Express",
         "hours": "09:30-18:00"
       },
       {
-        "name": "Etelä",
+        "name": "Etelän sompahissi",
         "hours": "09:30-18:00"
       },
       {
@@ -179,6 +174,10 @@
         "hours": "09:30-18:00"
       },
       {
+        "name": "Gondoli 2000",
+        "hours": "09:30-18:00"
+      },
+      {
         "name": "Vesirikka-autto",
         "hours": "09:30-18:00"
       },
@@ -198,7 +197,7 @@
     "source": "https://levi-CloudProd-agent.frendsapp.com/api/statistics/v1/today"
   },
   "yllas": {
-    "updated": "2026-12-26T07:51:20Z",
+    "updated": "2026-12-26T09:51:01Z",
     "slopesOpen": 25,
     "liftsOpen": 15,
     "openSlopes": [
