@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-26T09:50:56Z",
+  "updated": "2026-12-26T10:52:51Z",
   "levi": {
-    "updated": "2026-12-26T09:50:57Z",
+    "updated": "2026-12-26T10:52:52Z",
     "slopesOpen": 23,
     "slopesTotal": 44,
     "liftsOpen": 17,
@@ -197,7 +197,7 @@
     "source": "https://levi-CloudProd-agent.frendsapp.com/api/statistics/v1/today"
   },
   "yllas": {
-    "updated": "2026-12-26T09:51:01Z",
+    "updated": "2026-12-26T10:52:56Z",
     "slopesOpen": 25,
     "liftsOpen": 15,
     "openSlopes": [
@@ -224,7 +224,7 @@
       {
         "name": "Yhdysrinne II",
         "difficulty": "blue",
-        "hours": "10:00-18:45"
+        "hours": "10:00-17:00"
       },
       {
         "name": "Yhdysrinne 3 (valaistu, lumetettu)",
