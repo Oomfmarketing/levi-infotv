@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-28T12:52:59Z",
+  "updated": "2026-12-28T13:55:21Z",
   "levi": {
-    "updated": "2026-12-28T12:53:00Z",
+    "updated": "2026-12-28T13:55:22Z",
     "slopesOpen": 24,
     "slopesTotal": 44,
-    "liftsOpen": 15,
+    "liftsOpen": 16,
     "liftsTotal": 28,
     "snowDepthCm": 30,
     "openSlopes": [
@@ -155,6 +155,10 @@
         "hours": "09:30-18:00"
       },
       {
+        "name": "Aurinko",
+        "hours": "09:30-18:00"
+      },
+      {
         "name": "Leevilandia – Family Park mattohissi 1",
         "hours": "09:30-18:00"
       },
@@ -194,7 +198,7 @@
     "source": "https://levi-CloudProd-agent.frendsapp.com/api/statistics/v1/today"
   },
   "yllas": {
-    "updated": "2026-12-28T12:53:05Z",
+    "updated": "2026-12-28T13:55:26Z",
     "slopesOpen": 26,
     "liftsOpen": 16,
     "openSlopes": [
