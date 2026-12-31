@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-31T12:48:35Z",
+  "updated": "2026-12-31T15:56:26Z",
   "levi": {
-    "updated": "2026-12-31T12:48:36Z",
+    "updated": "2026-12-31T15:56:27Z",
     "slopesOpen": 24,
     "slopesTotal": 44,
     "liftsOpen": 18,
@@ -206,7 +206,7 @@
     "source": "https://levi-CloudProd-agent.frendsapp.com/api/statistics/v1/today"
   },
   "yllas": {
-    "updated": "2026-12-31T12:48:40Z",
+    "updated": "2026-12-31T15:56:31Z",
     "slopesOpen": 25,
     "liftsOpen": 16,
     "openSlopes": [
@@ -280,7 +280,7 @@
       {
         "name": "Aleksin rinne (valaistu, lumetettu)",
         "difficulty": "blue",
-        "hours": "10:00-19:00"
+        "hours": "10:00-00:00"
       },
       {
         "name": "Pomppurinne (Mini Park) (lumetettu, valaistu)",
@@ -295,37 +295,37 @@
       {
         "name": "Gondolirinne (valaistu, lumetettu)",
         "difficulty": "red",
-        "hours": "10:00-19:00"
+        "hours": "10:00-00:00"
       },
       {
         "name": "Täyspitkä (valaistu, lumetettu)",
         "difficulty": "red",
-        "hours": "09:00-19:00"
+        "hours": "10:00-00:00"
       },
       {
         "name": "Vekkulirinne 1 (valaistu, lumetettu)",
         "difficulty": "green",
-        "hours": "10:00-19:00"
+        "hours": "10:00-00:00"
       },
       {
         "name": "Vekkulirinne 2 (valaistu, lumetettu)",
         "difficulty": "green",
-        "hours": "10:00-19:00"
+        "hours": "10:00-00:00"
       },
       {
         "name": "Tekniikkarinne (valaistu, lumetettu)",
         "difficulty": "blue",
-        "hours": "10:00-19:00"
+        "hours": "10:00-00:00"
       },
       {
         "name": "Ylläs Snow Park (valaistu, lumetettu)",
         "difficulty": "blue",
-        "hours": "10:00-19:00"
+        "hours": "10:00-00:00"
       },
       {
         "name": "Auringonlasku (valaistu, lumetettu)",
         "difficulty": "blue",
-        "hours": "10:00-19:00"
+        "hours": "10:00-00:00"
       },
       {
         "name": "Aurinkorinne (valaistu, lumetettu)",
