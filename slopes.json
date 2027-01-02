@@ -1,46 +1,23 @@
 {
-  "updated": "2027-01-02T16:55:32Z",
+  "updated": "2027-01-02T17:49:22Z",
   "levi": {
-    "updated": "2027-01-02T16:55:33Z",
-    "slopesOpen": 2,
+    "updated": "2027-01-02T17:49:23Z",
+    "slopesOpen": 0,
     "slopesTotal": 44,
-    "liftsOpen": 4,
+    "liftsOpen": 1,
     "liftsTotal": 28,
     "snowDepthCm": 25,
-    "openSlopes": [
-      {
-        "name": "E.1",
-        "difficulty": "red",
-        "hours": "09:30-19:00"
-      },
-      {
-        "name": "N.1",
-        "difficulty": "red",
-        "hours": "09:30-19:00"
-      }
-    ],
+    "openSlopes": [],
     "openLifts": [
       {
         "name": "Express gondoli",
         "hours": "09:30-23:00"
-      },
-      {
-        "name": "North tuolihissi",
-        "hours": "09:30-19:00"
-      },
-      {
-        "name": "Glacier Express",
-        "hours": "09:30-19:00"
-      },
-      {
-        "name": "Eturinteiden sompa",
-        "hours": "09:30-19:00"
       }
     ],
     "source": "https://levi-CloudProd-agent.frendsapp.com/api/statistics/v1/today"
   },
   "yllas": {
-    "updated": "2027-01-02T16:55:37Z",
+    "updated": "2027-01-02T17:49:27Z",
     "slopesOpen": 25,
     "liftsOpen": 16,
     "openSlopes": [
